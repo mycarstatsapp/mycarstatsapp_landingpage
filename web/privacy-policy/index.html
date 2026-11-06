@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy · mycarstats</title>
+<meta name="description" content="Privacy policy of mycarstats: vehicle management app, offline, no account or subscription. All data stays on your device.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600&family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="../">mycar<span style="color:#3d7bf7">stats</span></a>
+    <div class="nav-links">
+      <a href="../">Home</a>
+      <a href="#" aria-current="page">Privacy</a>
+    </div>
+  </div>
+</nav>
+
+<main class="privacy-page">
+  <div class="privacy-inner">
+    <h1 class="section-head">Privacy policy</h1>
+    <p class="privacy-meta">Last updated: November 6, 2026 · App version: 1.0</p>
+
+    <section class="privacy-section">
+      <h2>1. Summary</h2>
+      <p>mycarstats is a vehicle expense and maintenance management app that works <strong>completely on your device</strong>. It requires no account, no email, no password, and no subscription. All data you enter (vehicles, mileage, expenses, maintenance, reminders) is stored locally in a SQLite database on this phone or tablet. Nothing is sent to external servers.</p>
+    </section>
+
+    <section class="privacy-section">
+      <h2>2. Data collected</h2>
+      <p>The app does not collect personally identifiable information. The only information stored is what you voluntarily enter:</p>
+      <ul>
+        <li>Vehicle data: make, model, year, VIN, license plate, fuel type, displacement, power, etc.</li>
+        <li>Odometer readings (mileage) and their dates.</li>
+        <li>Expenses: category, amount, date, and associated odometer.</li>
+        <li>Maintenance operations: type, date, mileage, cost, and notes.</li>
+        <li>Reminders: date and type of alert.</li>
+        <li>App preferences: language and measurement system (metric or US).</li>
+      </ul>
+      <p>This data stays on your device and does not leave it unless you voluntarily export it.</p>
+    </section>
+
+    <section class="privacy-section">
+      <h2>2.1 VIN lookup (optional)</h2>
+      <p>If you choose to add a vehicle by its vehicle identification number (VIN), the app sends the VIN to external services only when you explicitly tap the lookup button:</p>
+      <ul>
+        <li><strong>NHTSA (USA)</strong> to decode the VIN and retrieve make, model, year, body type, fuel type, and transmission.</li>
+        <li><strong>mcp.vin</strong> to retrieve EPA fuel economy data.</li>
+      </ul>
+      <p>This lookup is optional and under your control. You can avoid it by adding the vehicle manually. Data received is stored locally on your device.</p>
+    </section>
+
+    <section class="privacy-section">
+      <h2>3. Where data is stored</h2>
+      <p>Everything is stored in a local SQLite database within the app's private storage on your Android or iOS device. There is no remote database, no cloud, and no own backend.</p>
+    </section>
+
+    <section class="privacy-section">
+      <h2>4. Data sharing</h2>
+      <p>mycarstats <strong>does not share, sell, or transfer</strong> your data to third parties. No analytics, no advertising, no tracking cookies.</p>
+    </section>
+
+    <section class="privacy-section">
+      <h2>5. Backup and export</h2>
+      <p>You are solely responsible for your data. The app lets you export all your information to a JSON file and import it back at any time, from within the app, without uploading anything to the cloud. We recommend periodic backups if you change devices.</p>
+    </section>
+
+    <section class="privacy-section">
+      <h2>6. Data deletion</h2>
+      <p>To delete all your data, uninstall the app from your device. Doing so deletes the local database along with the app. You can also delete individual vehicles from within the app.</p>
+    </section>
+
+    <section class="privacy-section">
+      <h2>7. Cookies and tracking on this website</h2>
+      <p>This website does not use cookies, localStorage, or analytics scripts. The only network request it makes is loading typefaces from Google Fonts (Inter and Source Code Pro), which does not collect personally identifiable information through this website.</p>
+    </section>
+
+    <section class="privacy-section">
+      <h2>8. User rights</h2>
+      <p>Since data is stored locally on your device, you have full control over it: you can view, edit, export, or delete it at any time from the app.</p>
+    </section>
+
+    <section class="privacy-section">
+      <h2>9. Changes to this policy</h2>
+      <p>If we make relevant changes, they will be reflected here with a revised update date. We recommend reviewing this page occasionally.</p>
+    </section>
+
+    <section class="privacy-section">
+      <h2>10. Contact</h2>
+      <p>If you have questions about this policy or about data processing in mycarstats, you can contact us through the app's support channels.</p>
+    </section>
+
+    <div class="privacy-footer">
+      <p class="privacy-note">mycarstats — One-time purchase, no accounts, no subscriptions, no mandatory backend. All data stays on your device.</p>
+      <p><a href="../" style="color:var(--accent); text-decoration:underline; text-decoration-color:var(--border); text-underline-offset:3px;">← Back to home</a></p>
+    </div>
+  </div>
+</main>
+
+<script src="../script.js"></script>
+</body>
+</html>

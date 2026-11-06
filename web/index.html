@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>mycarstats — Vehicle management offline, no account or subscription</title>
+<meta name="description" content="Manage your vehicle's maintenance, expenses, and reminders. Everything on your device. No account, no subscription, no cloud.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600&family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="#">mycar<span style="color:#3d7bf7">stats</span></a>
+    <div class="nav-links">
+      <a href="#how-it-works">How it works</a>
+      <a href="./privacy-policy/">Privacy</a>
+      <a href="#download">Download</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <h1>Manage your vehicle.<br>Everything on your device.</h1>
+      <p class="hero-sub">Add your vehicle via VIN, record mileage, maintenance, and expenses. Everything stays on this device: no account, no subscription, no cloud.</p>
+      <div class="hero-actions">
+        <a href="#download" class="btn btn-primary">Download the app</a>
+      </div>
+    </div>
+    <div class="hero-vin">
+      <span class="vin-char">1</span><span class="vin-char">H</span><span class="vin-char">G</span><span class="vin-char">C</span><span class="vin-char">M</span><span class="vin-char">8</span><span class="vin-char">2</span><span class="vin-char">6</span><span class="vin-char">3</span><span class="vin-char">3</span><span class="vin-char">A</span><span class="vin-char">0</span><span class="vin-char">0</span><span class="vin-char">4</span><span class="vin-char">3</span><span class="vin-char">5</span><span class="vin-char">2</span>
+    </div>
+  </div>
+</header>
+
+<section class="dashboard">
+  <div class="dashboard-inner">
+    <h2 class="section-head">The app at a glance</h2>
+    <div class="dashboard-preview">
+      <div class="d-card">
+        <div class="d-label">Current mileage</div>
+        <div class="d-value">250.000 km</div>
+        <div class="d-meta">Last reading · 10/21/2026</div>
+      </div>
+      <div class="d-card">
+        <div class="d-label">Next maintenance</div>
+        <div class="d-value">Engine oil</div>
+        <div class="d-meta">15.000 km · Upcoming · Generic interval</div>
+      </div>
+      <div class="d-card">
+        <div class="d-label">Yearly costs</div>
+        <div class="d-value">1.240,00 €</div>
+        <div class="d-meta">Recorded · 842,00 € estimated fuel</div>
+      </div>
+      <div class="d-card">
+        <div class="d-label">Fuel estimate</div>
+        <div class="d-value">900 L / year</div>
+        <div class="d-meta">1.350,00 € estimated · Price: 1,50 €/L</div>
+      </div>
+    </div>
+    <p class="dashboard-note">Every number comes from data you entered. Nothing is invented: maintenance intervals show their source and verification level, and fuel costs are labeled as estimates, never as measured consumption.</p>
+  </div>
+</section>
+
+<section id="how-it-works" class="flow">
+  <div class="flow-inner">
+    <h2 class="section-head">How it works</h2>
+    <div class="flow-steps">
+      <div class="flow-step">
+        <div class="flow-num">01</div>
+        <h3>Add your vehicle via VIN</h3>
+        <p>Enter the vehicle identification number (17 characters) and the app queries NHTSA and the vehicle catalog to fill in make, model, year, displacement, and consumption. Everything is editable: the app never accepts an ambiguous match without your review.</p>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">02</div>
+        <h3>Or enter details manually</h3>
+        <p>If the VIN returns nothing or there is no connection, fill in only what you want: make, model, and year are enough. Everything else stays as "unknown", nothing is invented.</p>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">03</div>
+        <h3>Record mileage, expenses, and maintenance</h3>
+        <p>Log odometer readings, real expenses, and maintenance operations. The app calculates maintenance intervals, cost per kilometer, and fuel estimates from your data.</p>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">04</div>
+        <h3>Receive local reminders</h3>
+        <p>Inspection, insurance, and maintenance are scheduled on your device. No server, no account, no one knows what you drive.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="cta-inner">
+    <h2>Ready to manage your vehicle?</h2>
+    <p>Download the application for Android or iOS. It works from the first moment, without creating an account.</p>
+    <div class="cta-actions">
+      <a href="#download" class="btn btn-primary">Download the app</a>
+    </div>
+  </div>
+</section>
+
+<section id="download" class="download">
+  <div class="download-inner">
+    <h2 class="section-head">Download</h2>
+    <p class="download-note">Coming soon to Google Play. Leave your email to be notified when it launches.</p>
+    <div class="download-actions">
+      <a href="#" class="btn btn-outline">Notify me</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">mycar<span style="color:#3d7bf7">stats</span></div>
+    <p class="footer-note">A one-time purchase app, no accounts, no subscriptions, no mandatory backend. All data remains on your device.</p>
+    <div class="footer-legal">
+      <a href="./privacy-policy/">Privacy</a> · <a href="./terms-of-service/">Terms</a> · <a href="#">Open source</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
