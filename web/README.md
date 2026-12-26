@@ -1,4 +1,4 @@
-# Vehicle Manager — Landing page (estática)
+# Mycarstats — Landing page (estática)
 
 Directorio listo para subir tal cual a Cloudflare Pages (o cualquier estático): `index.html`, `style.css`, `script.js`. No hay dependencias externas salvo Google Fonts (Inter + Source Code Pro), que se cargan desde su CDN.
 

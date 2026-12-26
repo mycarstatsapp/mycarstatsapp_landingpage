@@ -1,4 +1,4 @@
-/* Vehicle Manager — Landing page scripts */
+/* Mycarstats — Landing page scripts */
 
 (function () {
   "use strict";
@@ -56,6 +56,6 @@
   announce.className = "visually-hidden";
   announce.setAttribute("aria-live", "polite");
   announce.textContent =
-    "Vehicle Manager landing page. Vehicle management offline, no account or subscription.";
+    "Mycarstats landing page. Vehicle management offline, no account or subscription.";
   document.body.insertBefore(announce, document.body.firstChild);
 })();
